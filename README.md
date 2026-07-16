@@ -31,6 +31,7 @@ This project transforms raw, fragmented operational data into actionable, execut
 ### 3. Interactive Data Storytelling (Looker Studio)
 *   Connected the BigQuery dataset directly to Looker Studio.
 *   Designed an interactive executive dashboard visualizing total sales volumes, dynamic profit margins, top-performing product sub-categories, and performance matrices mapping region-specific performance.
+*   🎨 **[View the Live Interactive Looker Studio Dashboard Here](https://datastudio.google.com/reporting/3c8aa67b-c078-4f79-9fa1-ddbf173d400e)**
 
 ---
 
